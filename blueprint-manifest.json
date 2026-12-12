@@ -1,0 +1,8 @@
+{
+  "name": "Agent Doc Blueprint",
+  "revision": "3.2",
+  "created": "2026-10-21",
+  "python_requirement": "3.10+",
+  "runtime_dependencies": [],
+  "important_note": "Starter kit only; validate host-specific permissions and compatibility in the target environment."
+}

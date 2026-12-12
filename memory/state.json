@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "project_name": "Agent Doc Blueprint",
+  "status": "draft",
+  "current_mode": "document",
+  "last_updated": "2026-10-21",
+  "confirmed": [
+    "This package is a reusable starter kit and not a completed audit of any target application."
+  ],
+  "proposed": [
+    "Use Markdown files as portable shared memory across agents.",
+    "Use graph traceability for requirements, evidence, decisions, tasks, risks, and tests."
+  ],
+  "open_questions": [
+    "Which external skills should be adopted after source, license, security, and compatibility review?",
+    "What project-specific requirements will the kit be used to scaffold?"
+  ],
+  "active_tasks": [],
+  "blockers": [
+    "Project-specific repository evidence is not part of the starter kit."
+  ],
+  "last_verification": {
+    "status": "not_run",
+    "details": "No application tests, builds, browser checks, deployments, or security scans were run by generating this template."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "AGENTS.md",
+    "docs/core/instructions.md",
+    "docs/core/current-state.md",
+    "docs/core/decisions.md",
+    "playbooks/context-and-memory.md",
+    "playbooks/graph-engineering.md",
+    "memory/state.json",
+    "memory/graph.json",
+    "docs/ai/graph-schema.md"
+  ],
+  "permission": {"edit": "ask", "bash": "ask", "webfetch": "ask"}
+}

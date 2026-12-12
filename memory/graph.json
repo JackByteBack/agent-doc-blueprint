@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "project": "Agent Doc Blueprint",
+  "updated_at": "2026-10-21",
+  "nodes": [{"id":"PROJ-001","type":"project","title":"Agent Doc Blueprint","status":"draft","summary":"Project root node.","refs":[],"owner":null,"created_at":"2026-10-21","updated_at":"2026-10-21","confidence":"low","tags":[]}],
+  "edges": []
+}
